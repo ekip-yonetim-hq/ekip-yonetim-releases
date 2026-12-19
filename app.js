@@ -12,19 +12,19 @@
    * =========================================================================
    */
   const RELEASE_BASE =
-    'https://github.com/ekip-yonetim-hq/ekip-yonetim-releases/releases/download/v1.0.0';
+    'https://github.com/ekip-yonetim-hq/ekip-yonetim-releases/releases/download/v1.0.1';
 
   const DOWNLOAD_CONFIG = {
-    version: 'v1.0.0',
+    version: 'v1.0.1',
     checksumsUrl: `${RELEASE_BASE}/SHA256SUMS.txt`,
     platforms: {
       'mac-arm64': {
         title: 'macOS (Apple Silicon · M1/M2/M3/M4)',
-        fileName: 'Ekip-Yonetim-1.0.0-arm64.dmg',
-        url: `${RELEASE_BASE}/Ekip-Yonetim-1.0.0-arm64.dmg`,
+        fileName: 'Ekip-Yonetim-1.0.1-arm64.dmg',
+        url: `${RELEASE_BASE}/Ekip-Yonetim-1.0.1-arm64.dmg`,
         sha256:
-          '6879341c95b2a62355f850a94046880ce1ad5b0b34db1461bc1da717cdd4f9c3',
-        verifyCmd: 'shasum -a 256 ~/Downloads/Ekip-Yonetim-1.0.0-arm64.dmg',
+          '414ed42f4412bb501b57e1eaa4ba727bb371b8246f0529a8f28388c90e0aa1da',
+        verifyCmd: 'shasum -a 256 ~/Downloads/Ekip-Yonetim-1.0.1-arm64.dmg',
         guideTitle: 'macOS Kurulum Adımları',
         steps: [
           'İndirme tamamlandıktan sonra aşağıdaki SHA-256 özetini terminalde doğrulayabilirsiniz.',
@@ -35,10 +35,10 @@
       },
       'mac-x64': {
         title: 'macOS (Intel İşlemci · x64)',
-        fileName: 'Ekip-Yonetim-1.0.0-x64.dmg',
+        fileName: 'Ekip-Yonetim-1.0.1-x64.dmg',
         url: '',
         sha256: '',
-        verifyCmd: 'shasum -a 256 ~/Downloads/Ekip-Yonetim-1.0.0-x64.dmg',
+        verifyCmd: 'shasum -a 256 ~/Downloads/Ekip-Yonetim-1.0.1-x64.dmg',
         guideTitle: 'macOS (Intel) Kurulum Adımları',
         steps: [
           'Intel (x64) paketi GitHub Actions üzerinden yayınlandığında bu alandan doğrudan indirilebilecektir.',
@@ -48,11 +48,11 @@
       },
       'win-x64': {
         title: 'Windows 10 / 11 (64-bit Paket)',
-        fileName: 'Ekip-Yonetim-1.0.0-x64.zip',
-        url: `${RELEASE_BASE}/Ekip-Yonetim-1.0.0-x64.zip`,
+        fileName: 'Ekip-Yonetim-1.0.1-x64.zip',
+        url: `${RELEASE_BASE}/Ekip-Yonetim-1.0.1-x64.zip`,
         sha256:
-          '33f48d0b8e9efd14eb380adde93a16bfa0edf0e4ac773463d76d36bd2b052aeb',
-        verifyCmd: 'certutil -hashfile Ekip-Yonetim-1.0.0-x64.zip SHA256',
+          '030ccab3f061d404f210fdc7f07aed432cc13ba66a56c2b8d53400281cbcfa52',
+        verifyCmd: 'certutil -hashfile Ekip-Yonetim-1.0.1-x64.zip SHA256',
         guideTitle: 'Windows Kurulum Adımları',
         steps: [
           'İndirme tamamlandıktan sonra PowerShell/CMD üzerinden aşağıdaki SHA-256 özetini doğrulayabilirsiniz.',
@@ -63,11 +63,11 @@
       },
       'win-portable': {
         title: 'Windows Taşınabilir (Kurulumsuz)',
-        fileName: 'Ekip-Yonetim-1.0.0-x64.zip',
-        url: `${RELEASE_BASE}/Ekip-Yonetim-1.0.0-x64.zip`,
+        fileName: 'Ekip-Yonetim-1.0.1-x64.zip',
+        url: `${RELEASE_BASE}/Ekip-Yonetim-1.0.1-x64.zip`,
         sha256:
-          '33f48d0b8e9efd14eb380adde93a16bfa0edf0e4ac773463d76d36bd2b052aeb',
-        verifyCmd: 'certutil -hashfile Ekip-Yonetim-1.0.0-x64.zip SHA256',
+          '030ccab3f061d404f210fdc7f07aed432cc13ba66a56c2b8d53400281cbcfa52',
+        verifyCmd: 'certutil -hashfile Ekip-Yonetim-1.0.1-x64.zip SHA256',
         guideTitle: 'Windows Taşınabilir Sürüm Adımları',
         steps: [
           'SHA-256 özetini doğruladıktan sonra .zip arşivini bir klasöre çıkarıp kurulumsuz olarak "Ekip Yönetim.exe" dosyasını açın.',
