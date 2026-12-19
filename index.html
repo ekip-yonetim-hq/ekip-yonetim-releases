@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="tr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ekip Yönetim — macOS ve Windows için hiyerarşik görev yönetimi, canlı 720p60 görüntülü toplantı, departman sohbeti, 49 MB akıllı dosya sıkıştırıcı ve ücretsiz yerel takım asistanı."
+    />
+    <meta name="theme-color" content="#0c1020" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none';"
+    />
+    <title>Ekip Yönetim — Kurumsal Masaüstü Ekip Platformu</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Sabit Cam Efektli Üst Gezinme Çubuğu -->
+    <header class="site-nav" id="top">
+      <div class="nav-inner container">
+        <a href="#top" class="brand-link" aria-label="Ekip Yönetim Ana Sayfa">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+              <path
+                d="M9 8.5h14v3.4H12.9v2.8h8.6v3.2h-8.6v3h10.1v3.4H9V8.5z"
+                fill="currentColor"
+              />
+              <circle cx="23.5" cy="9" r="2.2" fill="#6ee7b7" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Ekip Yönetim</strong>
+            <span class="brand-ver">v1.0</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Bölümler">
+          <a href="#ozellikler">Özellikler</a>
+          <a href="#hiyerarsi">Hiyerarşi</a>
+          <a href="#guvenlik">Güvenlik</a>
+          <a href="#kurulum">Kurulum</a>
+          <a href="#indir">İndir</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Temayı değiştir"
+            title="Açık / Koyu Tema Değiştir"
+          >
+            <svg
+              class="icon-sun"
+              viewBox="0 0 24 24"
+              width="17"
+              height="17"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg
+              class="icon-moon"
+              viewBox="0 0 24 24"
+              width="17"
+              height="17"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+
+          <a href="#indir" class="btn btn-primary btn-sm">
+            <svg
+              viewBox="0 0 24 24"
+              width="15"
+              height="15"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Hemen İndir</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================================================================
+           HERO BÖLÜMÜ — Mimari Eskiz Arka Plan + Çift Platform İndirme + Canlı Uygulama Önizleme
+           ================================================================ -->
+      <section class="hero-section">
+        <!-- Atmosferik Işık Küreleri & Uygulamanın İmzası Olan Mimari Eskiz Ufuk Çizgisi -->
+        <div class="hero-backdrop" aria-hidden="true">
+          <div class="hero-glow hero-glow-a"></div>
+          <div class="hero-glow hero-glow-b"></div>
+          <svg
+            class="hero-skyline-svg"
+            viewBox="0 0 1440 520"
+            preserveAspectRatio="xMidYMax slice"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <defs>
+              <linearGradient id="planeTrail" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="currentColor" stop-opacity="0" />
+                <stop offset="65%" stop-color="currentColor" stop-opacity="0.32" />
+                <stop offset="100%" stop-color="currentColor" stop-opacity="0.7" />
+              </linearGradient>
+            </defs>
+
+            <!-- Üst Gökyüzünde Süzülen Minimal Eskiz Uçak -->
+            <g class="sky-plane-group">
+              <path
+                d="M-220 96 Q -90 88 26 92"
+                stroke="url(#planeTrail)"
+                stroke-width="1.2"
+                stroke-dasharray="5 6"
+                stroke-linecap="round"
+              />
+              <g transform="translate(26 84)">
+                <path
+                  d="M0 8 L22 7.2 L32 8.2 L22 9.4 L0 8 Z"
+                  stroke="currentColor"
+                  stroke-width="1.2"
+                  fill="currentColor"
+                  fill-opacity="0.16"
+                />
+                <path
+                  d="M12 7.5 L18 1.5 L21 1.8 L17.5 7.4"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                />
+                <path
+                  d="M12 8.8 L17.5 14.5 L20.5 14.2 L17.2 8.9"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                />
+                <path
+                  d="M1.5 7.8 L4.5 3.6 L6.8 3.9 L5.2 7.6"
+                  stroke="currentColor"
+                  stroke-width="1"
+                />
+              </g>
+            </g>
+
+            <!-- Taban Ufuk Çizgisine Oturan Modern Rezidans & Ofis Silueti -->
+            <g class="skyline-buildings" stroke="currentColor" stroke-width="1">
+              <line x1="0" y1="518" x2="1440" y2="518" stroke-opacity="0.4" />
+              <path d="M36 518V406H122V518" stroke-opacity="0.34" />
+              <path d="M52 430H106M52 452H106M52 474H106M52 496H106" stroke-opacity="0.2" />
+
+              <path d="M138 518V338L162 320H228V518" stroke-opacity="0.4" />
+              <path d="M158 348H210M158 370H210M158 392H210M158 414H210M158 436H210M158 458H210M158 480H210" stroke-opacity="0.2" />
+
+              <path d="M248 518V386H332V518" stroke-opacity="0.3" />
+              <path d="M266 410H314M266 434H314M266 458H314M266 482H314" stroke-opacity="0.16" />
+
+              <path d="M358 518V282H448V518" stroke-opacity="0.32" />
+              <path d="M398 282V256" stroke-opacity="0.3" />
+              <path d="M376 312H430M376 338H430M376 364H430M376 390H430M376 416H430M376 442H430" stroke-opacity="0.18" />
+
+              <path d="M1010 518V296L1044 274H1110V518" stroke-opacity="0.34" />
+              <path d="M1028 316H1092M1028 342H1092M1028 368H1092M1028 394H1092M1028 420H1092M1028 446H1092" stroke-opacity="0.18" />
+
+              <path d="M1132 518V368H1230V518" stroke-opacity="0.36" />
+              <path d="M1150 392H1212M1150 418H1212M1150 444H1212M1150 470H1212" stroke-opacity="0.2" />
+
+              <path d="M1252 518V318H1356V518" stroke-opacity="0.4" />
+              <path d="M1304 318V286" stroke-opacity="0.32" />
+              <path d="M1270 344H1338M1270 368H1338M1270 392H1338M1270 416H1338M1270 440H1338M1270 464H1338" stroke-opacity="0.2" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>v1.0 Yayında · macOS &amp; Windows · %100 Ücretsiz Topluluk Sürümü</span>
+          </div>
+
+          <h1 class="hero-title">
+            Ekibinizi Tek Merkezden,<br />
+            <span class="text-gradient">Hiyerarşi ve Güvenlikle</span> Yönetin.
+          </h1>
+
+          <p class="hero-subtitle">
+            Departman sohbetleri, 720p 60fps görüntülü toplantılar, 49 MB akıllı yerel dosya
+            sıkıştırıcı, 4 kademeli yetki mimarisi ve <strong>%100 ücretsiz yerel Kişisel Asistan</strong>
+            tek bir hızlı masaüstü uygulamasında.
+          </p>
+
+          <!-- İşletim Sistemini Otomatik Algılayan Çift Platform İndirme Çubuğu -->
+          <div class="hero-cta-group">
+            <button
+              type="button"
+              class="btn btn-primary btn-lg download-trigger"
+              data-platform="mac-arm64"
+              id="heroMacBtn"
+            >
+              <svg class="os-icon" viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+                <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z" />
+              </svg>
+              <span class="btn-label-stack">
+                <strong>macOS için İndir</strong>
+                <small>Apple Silicon &amp; Intel (.dmg)</small>
+              </span>
+              <span class="os-rec-badge" data-rec-for="mac">Sisteminiz</span>
+            </button>
+
+            <button
+              type="button"
+              class="btn btn-secondary btn-lg download-trigger"
+              data-platform="win-x64"
+              id="heroWinBtn"
+            >
+              <svg class="os-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M3 5.55 10.35 4.5v7.1H3V5.55Zm0 12.9 7.35 1.05v-7.05H3v6Zm8.25 1.18L21 21v-8.55h-9.75v7.18Zm0-15.26v7.23H21V3l-9.75 1.37Z" />
+              </svg>
+              <span class="btn-label-stack">
+                <strong>Windows için İndir</strong>
+                <small>Windows 10 / 11 · 64-bit (.zip)</small>
+              </span>
+              <span class="os-rec-badge" data-rec-for="win">Sisteminiz</span>
+            </button>
+          </div>
+
+          <div class="hero-meta-strip">
+            <span>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              PostgreSQL RLS + Keychain / DPAPI
+            </span>
+            <span>·</span>
+            <span>4 Dil: TR · EN · DE · FR</span>
+            <span>·</span>
+            <span>Açık &amp; Koyu Tema</span>
+            <span>·</span>
+            <a href="#indir" class="meta-link">Tüm indirme seçenekleri ↓</a>
+          </div>
+
+          <!-- İNTERAKTİF MASAÜSTÜ UYGULAMA VİTRİNİ -->
+          <div class="app-showcase-wrap reveal">
+            <div class="showcase-tabs" role="tablist" aria-label="Uygulama Ekran Önizlemeleri">
+              <button type="button" class="showcase-tab is-active" role="tab" aria-selected="true" data-preview="overview">
+                Genel Bakış
+              </button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-preview="chat">
+                Departman Sohbeti
+              </button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-preview="voice">
+                720p60 Canlı Oda
+              </button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-preview="assistant">
+                Aurora Asistan
+              </button>
+            </div>
+
+            <div class="app-window">
+              <!-- Masaüstü Pencere Üst Çubuğu -->
+              <div class="app-win-topbar">
+                <div class="win-traffic-lights" aria-hidden="true">
+                  <span class="tl tl-red"></span>
+                  <span class="tl tl-amber"></span>
+                  <span class="tl tl-green"></span>
+                </div>
+                <div class="win-title">Ekip Yönetim — Masaüstü İstemcisi</div>
+                <div class="win-status">
+                  <span class="win-dot"></span>
+                  <span>Canlı Senkron · 4ms</span>
+                </div>
+              </div>
+
+              <!-- Pencere İç İskeleti -->
+              <div class="app-win-body">
+                <!-- Sol Koyu Activity Rail -->
+                <aside class="win-rail" aria-hidden="true">
+                  <div class="rail-top">
+                    <span class="rail-ico is-active" title="Ana Sayfa">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+                    </span>
+                    <span class="rail-ico" title="Sohbet">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </span>
+                    <span class="rail-ico" title="Görevler">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                    </span>
+                    <span class="rail-ico" title="Belgeler">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                    </span>
+                    <span class="rail-ico" title="Yönetici Paneli">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </span>
+                  </div>
+                  <div class="rail-bottom">
+                    <!-- Uygulamadaki İmzalı Dairesel Aurora Orb Asistan İkonu -->
+                    <span class="mini-aurora-orb" title="Kişisel Asistan (⌘K)">
+                      <svg viewBox="0 0 36 36" width="22" height="22" fill="none">
+                        <ellipse cx="18" cy="18" rx="12" ry="5" transform="rotate(-32 18 18)" stroke="#a5b4fc" stroke-width="1.3" stroke-opacity="0.8"/>
+                        <ellipse cx="18" cy="18" rx="12" ry="5" transform="rotate(32 18 18)" stroke="#67e8f9" stroke-width="1.3" stroke-opacity="0.75"/>
+                        <path d="M18 8.5 L20.1 15.9 L27.5 18 L20.1 20.1 L18 27.5 L15.9 20.1 L8.5 18 L15.9 15.9 Z" fill="#ffffff"/>
+                      </svg>
+                    </span>
+                    <span class="rail-ico" title="Ayarlar">
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+                    </span>
+                  </div>
+                </aside>
+
+                <!-- Departman Yan Menüsü -->
+                <aside class="win-sidebar" aria-hidden="true">
+                  <div class="win-sidebar-label">DEPARTMANLAR</div>
+                  <div class="win-dept is-active"><span class="dept-hash">#</span> Yazılım &amp; Ar-Ge</div>
+                  <div class="win-dept"><span class="dept-hash">#</span> Tasarım &amp; Medya</div>
+                  <div class="win-dept"><span class="dept-hash">#</span> Operasyon &amp; İK</div>
+                  <div class="win-dept"><span class="dept-hash">#</span> Finans &amp; Raporlama</div>
+
+                  <div class="win-sidebar-label" style="margin-top: 14px">CANLI ODALAR</div>
+                  <div class="win-room">
+                    <span class="room-pulse"></span>
+                    <span>Yönetim Kurulu</span>
+                    <small>3/6</small>
+                  </div>
+                  <div class="win-room">
+                    <span class="room-pulse is-idle"></span>
+                    <span>Yazılım · Toplantı</span>
+                    <small>2/6</small>
+                  </div>
+                </aside>
+
+                <!-- Dinamik Ekran İçeriği (4 Etkileşimli Sekme) -->
+                <div class="win-canvas">
+                  <!-- PANEL 1: GENEL BAKIŞ -->
+                  <div class="preview-pane is-active" data-pane="overview">
+                    <div class="pane-head">
+                      <div>
+                        <span class="pane-kicker">ANA YÖNETİCİ PANELİ</span>
+                        <h3>Organizasyon Özeti</h3>
+                      </div>
+                      <span class="pane-badge-ok">%94 Zamanında Teslim</span>
+                    </div>
+
+                    <div class="mock-kpi-row">
+                      <div class="mock-kpi">
+                        <span>Aktif Departman</span>
+                        <strong>6</strong>
+                      </div>
+                      <div class="mock-kpi">
+                        <span>Tamamlanan Görev</span>
+                        <strong class="c-ok">48</strong>
+                      </div>
+                      <div class="mock-kpi">
+                        <span>Devam Eden</span>
+                        <strong class="c-accent">11</strong>
+                      </div>
+                      <div class="mock-kpi">
+                        <span>Belge Havuzu</span>
+                        <strong>142</strong>
+                      </div>
+                    </div>
+
+                    <div class="mock-overview-grid">
+                      <div class="mock-donut-card">
+                        <svg viewBox="0 0 120 120" width="96" height="96" class="mock-donut-svg">
+                          <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="13" />
+                          <circle cx="60" cy="60" r="44" fill="none" stroke="#10b981" stroke-width="13" stroke-dasharray="198 276" stroke-linecap="round" transform="rotate(-90 60 60)" />
+                          <circle cx="60" cy="60" r="44" fill="none" stroke="#6366f1" stroke-width="13" stroke-dasharray="48 276" stroke-dashoffset="-204" stroke-linecap="round" transform="rotate(-90 60 60)" />
+                          <text x="60" y="58" text-anchor="middle" fill="currentColor" font-size="18" font-weight="800">%76</text>
+                          <text x="60" y="72" text-anchor="middle" fill="currentColor" opacity="0.6" font-size="8.5">Biten</text>
+                        </svg>
+                        <div class="mock-donut-legend">
+                          <div><i style="background:#10b981"></i> Tamamlandı · 48</div>
+                          <div><i style="background:#6366f1"></i> Sürüyor · 11</div>
+                          <div><i style="background:#f59e0b"></i> Beklemede · 4</div>
+                        </div>
+                      </div>
+
+                      <div class="mock-feed-card">
+                        <div class="mock-feed-title">Son Etkinlikler</div>
+                        <div class="mock-feed-item">
+                          <span class="m-dot ok"></span>
+                          <span><strong>Zeynep K.</strong> Q4 Bütçe Sunumunu 1 gün erken teslim etti</span>
+                        </div>
+                        <div class="mock-feed-item">
+                          <span class="m-dot acc"></span>
+                          <span><strong>Ahmet Y.</strong> sunum.pdf dosyasını %64 sıkıştırıp yükledi</span>
+                        </div>
+                        <div class="mock-feed-item">
+                          <span class="m-dot warn"></span>
+                          <span><strong>Onay Kutusu:</strong> 1 yeni rol güncelleme talebi bekliyor</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- PANEL 2: DEPARTMAN SOHBETİ -->
+                  <div class="preview-pane" data-pane="chat">
+                    <div class="pane-head">
+                      <div>
+                        <span class="pane-kicker"># YAZILIM &amp; AR-GE · 12 ÜYE</span>
+                        <h3>Canlı Departman Sohbeti</h3>
+                      </div>
+                      <span class="pane-badge-info">📌 1 Sabitli Mesaj</span>
+                    </div>
+
+                    <div class="mock-chat-stream">
+                      <div class="mock-msg">
+                        <span class="m-av av-boss">İY</span>
+                        <div class="m-bubble">
+                          <div class="m-meta"><strong>İkbal Yönetici</strong> <span class="m-role boss">Yönetici</span> <small>14:18</small></div>
+                          <p><span class="m-mention">@Ahmet Yılmaz</span> yeni sürüm paketini <strong>cuma 18:00</strong> öncesi tamamlayalım.</p>
+                          <div class="m-reactions">
+                            <span>✅ 4</span>
+                            <span>🚀 3</span>
+                            <span class="m-task-tag">✓ Göreve Dönüştürüldü</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="mock-msg is-own">
+                        <span class="m-av av-lead">AY</span>
+                        <div class="m-bubble">
+                          <div class="m-meta"><strong>Ahmet Yılmaz</strong> <span class="m-role lead">Dept. Yöneticisi</span> <small>14:21</small></div>
+                          <p>Tamamdır, test raporunu sıkıştırıp ekledim (`%58 tasarruf`).</p>
+                          <div class="m-file-chip">📄 v1.0-guvenlik-raporu.pdf · 1.8 MB</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- PANEL 3: CANLI GÖRÜNTÜLÜ ODA -->
+                  <div class="preview-pane" data-pane="voice">
+                    <div class="pane-head">
+                      <div>
+                        <span class="pane-kicker">ŞİFRELİ ÖZEL KANAL · WEBRTC P2P</span>
+                        <h3>Yönetim Kurulu Odası</h3>
+                      </div>
+                      <span class="pane-badge-ok">720p · 60 FPS</span>
+                    </div>
+
+                    <div class="mock-video-grid">
+                      <div class="mock-tile is-speaking">
+                        <span class="tile-av av-boss">İY</span>
+                        <span class="tile-name">İkbal · Konuşuyor</span>
+                        <span class="tile-pill">HD · Blur Açık</span>
+                      </div>
+                      <div class="mock-tile">
+                        <span class="tile-av av-vice">ZK</span>
+                        <span class="tile-name">Zeynep · Yardımcı</span>
+                        <span class="tile-pill">✋ Söz İstiyor</span>
+                      </div>
+                      <div class="mock-tile tile-screen">
+                        <span class="screen-badge">🖥️ Ekran Paylaşımı · 1080p 30fps</span>
+                        <div class="screen-bars">
+                          <span></span><span></span><span></span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="mock-call-bar">
+                      <span class="call-btn">🎤 Mikrofon</span>
+                      <span class="call-btn is-on">📹 Kamera</span>
+                      <span class="call-btn is-on">🖥️ Ekran</span>
+                      <span class="call-btn">✋ El Kaldır</span>
+                      <span class="call-btn is-end">Ayrıl</span>
+                    </div>
+                  </div>
+
+                  <!-- PANEL 4: AURORA KİŞİSEL ASİSTAN -->
+                  <div class="preview-pane" data-pane="assistant">
+                    <div class="pane-head">
+                      <div>
+                        <span class="pane-kicker">%100 YEREL &amp; ÜCRETSİZ DOĞAL DİL MOTORU</span>
+                        <h3>Kişisel Ekip Asistanı</h3>
+                      </div>
+                      <span class="pane-badge-info">⌘K / Ctrl+K</span>
+                    </div>
+
+                    <div class="mock-ai-prompt">
+                      <span>"1. departmandaki amhet'e yairn 18:00 teslimli sunum göerv yukle"</span>
+                    </div>
+                    <div class="mock-ai-correction">
+                      ✨ Otomatik anlaşıldı: <em>amhet → Ahmet Yılmaz</em> · <em>yairn → Yarın</em>
+                    </div>
+                    <div class="mock-ai-card">
+                      <div class="ai-card-top">
+                        <strong>Önizleme &amp; Onay Kartı · Görev Oluştur</strong>
+                        <span class="pane-badge-ok">Yetki Doğrulandı</span>
+                      </div>
+                      <div class="ai-card-grid">
+                        <div><small>Başlık</small><span>Sunum</span></div>
+                        <div><small>Atanan</small><span>Ahmet Yılmaz</span></div>
+                        <div><small>Departman</small><span>Yazılım &amp; Ar-Ge</span></div>
+                        <div><small>Son Teslim</small><span>Yarın 18:00</span></div>
+                      </div>
+                      <div class="ai-card-actions">
+                        <span class="ai-btn-ok">✓ Onayla ve Uygula</span>
+                        <span class="ai-btn-cancel">İptal</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           İNDİRME MERKEZİ — HEM MACOS HEM WINDOWS
+           ================================================================ -->
+      <section class="section download-section" id="indir">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">MASAÜSTÜ İNDİRME MERKEZİ</span>
+            <h2>İşletim Sisteminizi Seçin ve Hemen Başlayın</h2>
+            <p>
+              Tek kod tabanı, tam performans. Hem <strong>macOS</strong> hem
+              <strong>Windows</strong> sürümleri aynı bulut veritabanında anlık ve senkron çalışır.
+            </p>
+          </div>
+
+          <div class="download-grid">
+            <!-- macOS İNDİRME KARTI -->
+            <article class="download-card reveal" id="cardMac">
+              <div class="dl-card-top">
+                <div class="dl-os-badge is-mac">
+                  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+                    <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="dl-title-row">
+                    <h3>macOS</h3>
+                    <span class="dl-rec-chip" data-card-rec="mac">Önerilen</span>
+                  </div>
+                  <p class="dl-sub">macOS 12 ve üzeri · Keychain şifrelemeli</p>
+                </div>
+              </div>
+
+              <div class="dl-specs">
+                <span>Sürüm <strong>1.0.0</strong></span>
+                <span>Biçim <strong>.dmg</strong></span>
+                <span>Boyut <strong>~115 MB</strong></span>
+                <span>Lisans <strong>Ücretsiz</strong></span>
+              </div>
+
+              <div class="dl-buttons">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-full download-trigger"
+                  data-platform="mac-arm64"
+                >
+                  <span>Apple Silicon (M1 / M2 / M3 / M4) İndir</span>
+                  <small>.dmg</small>
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-outline btn-full download-trigger"
+                  data-platform="mac-x64"
+                >
+                  <span>Intel İşlemcili Mac İndir</span>
+                  <small>x64 .dmg</small>
+                </button>
+              </div>
+
+              <details class="dl-guide">
+                <summary>İlk açılışta "Tanınmayan Geliştirici" uyarısı çıkarsa?</summary>
+                <ol>
+                  <li>İndirilen <code>.dmg</code> dosyasını açıp <strong>Ekip Yönetim</strong> uygulamasını <strong>Applications</strong> klasörüne sürükleyin.</li>
+                  <li>İlk açılışta uyarı çıkarsa <strong>Sistem Ayarları → Gizlilik ve Güvenlik</strong> bölümünden <strong>"Yine de Aç"</strong> butonuna tıklayın (yalnızca ilk kez sorulur).</li>
+                </ol>
+              </details>
+            </article>
+
+            <!-- WINDOWS İNDİRME KARTI -->
+            <article class="download-card reveal" id="cardWin">
+              <div class="dl-card-top">
+                <div class="dl-os-badge is-win">
+                  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+                    <path d="M3 5.55 10.35 4.5v7.1H3V5.55Zm0 12.9 7.35 1.05v-7.05H3v6Zm8.25 1.18L21 21v-8.55h-9.75v7.18Zm0-15.26v7.23H21V3l-9.75 1.37Z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="dl-title-row">
+                    <h3>Windows</h3>
+                    <span class="dl-rec-chip" data-card-rec="win">Önerilen</span>
+                  </div>
+                  <p class="dl-sub">Windows 10 / 11 (64-bit) · DPAPI şifrelemeli</p>
+                </div>
+              </div>
+
+              <div class="dl-specs">
+                <span>Sürüm <strong>1.0.0</strong></span>
+                <span>Biçim <strong>.zip</strong></span>
+                <span>Boyut <strong>147 MB</strong></span>
+                <span>Lisans <strong>Ücretsiz</strong></span>
+              </div>
+
+              <div class="dl-buttons">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-full download-trigger"
+                  data-platform="win-x64"
+                >
+                  <span>Windows 10 / 11 Paketi İndir</span>
+                  <small>64-bit .zip</small>
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-outline btn-full download-trigger"
+                  data-platform="win-portable"
+                >
+                  <span>Taşınabilir (Kurulumsuz) Sürüm</span>
+                  <small>Portable .zip</small>
+                </button>
+              </div>
+
+              <details class="dl-guide">
+                <summary>Windows SmartScreen mavi ekran uyarısı çıkarsa?</summary>
+                <ol>
+                  <li>Mavi Windows Defender SmartScreen penceresinde <strong>"Ek bilgi" (More info)</strong> bağlantısına tıklayın.</li>
+                  <li>Açılan <strong>"Yine de çalıştır" (Run anyway)</strong> butonuyla kurulum sihirbazını başlatın.</li>
+                </ol>
+              </details>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           BENTO ÖZELLİKLER VİTRİNİ
+           ================================================================ -->
+      <section class="section" id="ozellikler">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">TEMEL YETENEKLER</span>
+            <h2>Bir Ekibin İhtiyaç Duyduğu Her Şey, Tek Masaüstü Uygulamasında</h2>
+            <p>
+              Ücretli eklenti veya harici API maliyeti olmadan, hız ve mahremiyet odaklı modern
+              ekip çalışma ortamı.
+            </p>
+          </div>
+
+          <div class="bento-grid">
+            <!-- BENTO 1: BÜYÜK KART — AURORA KİŞİSEL ASİSTAN -->
+            <article class="bento-card bento-span-2 reveal">
+              <div class="bento-orb-row">
+                <div class="feature-aurora-orb" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="38" height="38" fill="none">
+                    <defs>
+                      <linearGradient id="orbStar" x1="10" y1="10" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#ffffff" />
+                        <stop offset="60%" stop-color="#c7d2fe" />
+                        <stop offset="100%" stop-color="#67e8f9" />
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="24" cy="24" rx="17" ry="7" transform="rotate(-30 24 24)" stroke="#a5b4fc" stroke-width="1.5" stroke-opacity="0.85" />
+                    <ellipse cx="24" cy="24" rx="17" ry="7" transform="rotate(30 24 24)" stroke="#67e8f9" stroke-width="1.5" stroke-opacity="0.8" />
+                    <path d="M24 10 L27 21 L38 24 L27 27 L24 38 L21 27 L10 24 L21 21 Z" fill="url(#orbStar)" />
+                  </svg>
+                </div>
+                <span class="bento-tag">%100 Yerel · Sıfır API Maliyeti</span>
+              </div>
+              <h3>Aurora Kişisel Ekip Asistanı</h3>
+              <p>
+                Yazım hatalarını bile anlayan yerel doğal dil motoruyla tek cümlede görev atayın,
+                toplantı planlayın, davet kodu oluşturun veya ekip performansını analiz edin. Her
+                yazma işlemi öncesi düzenlenebilir <strong>Önizleme &amp; Onay Kartı</strong> sunar.
+              </p>
+              <div class="bento-chips">
+                <span>⌘K / Ctrl+K Hızlı Erişim</span>
+                <span>Kişisel &amp; Departman Performans Yorumu</span>
+                <span>Türkçe Yazım Hatası Toleransı</span>
+              </div>
+            </article>
+
+            <!-- BENTO 2: WEBRTC GÖRÜNTÜLÜ TOPLANTI -->
+            <article class="bento-card reveal">
+              <div class="bento-icon-box is-cyan">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+              </div>
+              <h3>720p 60fps Canlı Toplantılar</h3>
+              <p>
+                Donanım hızlandırmalı WebRTC video, 1080p ekran paylaşımı, kamera arka plan
+                bulanıklaştırma (Blur), söz isteme (el kaldırma) ve oda içi hızlı sohbet.
+              </p>
+            </article>
+
+            <!-- BENTO 3: 49 MB YEREL DOSYA SIKIŞTIRICI -->
+            <article class="bento-card reveal">
+              <div class="bento-icon-box is-emerald">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              </div>
+              <h3>49 MB Akıllı Dosya Sıkıştırıcı</h3>
+              <p>
+                PDF, Word (.docx), Excel (.xlsx) ve görseller yüklenmeden önce cihazınızda %100
+                yerel olarak sıkıştırılır; belgeler harici sunuculara asla gitmez.
+              </p>
+            </article>
+
+            <!-- BENTO 4: DEPARTMAN SOHBETİ -->
+            <article class="bento-card reveal">
+              <div class="bento-icon-box is-indigo">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <h3>Kurumsal Departman Sohbeti</h3>
+              <p>
+                Duyuru modu, mesaj sabitleme, hızlı emoji tepkileri, <code>@İsim</code> etiketleme,
+                sürükle-bırak dosya paylaşımı ve tek tıkla <strong>"Mesajı Göreve Dönüştür"</strong>.
+              </p>
+            </article>
+
+            <!-- BENTO 5: PDF & EXCEL RAPORLAMA -->
+            <article class="bento-card reveal">
+              <div class="bento-icon-box is-amber">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              </div>
+              <h3>Tek Tıkla PDF &amp; Excel Raporu</h3>
+              <p>
+                Kurumsal A4 PDF yönetici özetleri ve 4 sekmeli gerçek <code>.xlsx</code> performans
+                tabloları; erken, zamanında ve geciken teslim istatistikleriyle.
+              </p>
+            </article>
+
+            <!-- BENTO 6: 4 DİL & KİŞİSELLEŞTİRME -->
+            <article class="bento-card reveal">
+              <div class="bento-icon-box is-violet">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <h3>4 Dil &amp; Çift Premium Tema</h3>
+              <p>
+                Türkçe, İngilizce, Almanca ve Fransızca tam arayüz desteği. Midnight Obsidian koyu
+                tema ve ferah gündüz teması arasında anında geçiş.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           İNTERAKTİF 4 KADEMELİ HİYERARŞİ & YETKİ KEŞFEDİCİ
+           ================================================================ -->
+      <section class="section section-alt" id="hiyerarsi">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">4 KADEMELİ ROL MİMARİSİ (RBAC)</span>
+            <h2>Herkes Yalnızca Yetkili Olduğu Alanı Görür ve Yönetir</h2>
+            <p>
+              Yetki kuralları hem arayüzde hem de doğrudan PostgreSQL veritabanı politikalarında
+              (RLS) zorlanır. Bir rol seçip yetkilerini inceleyin:
+            </p>
+          </div>
+
+          <div class="rbac-explorer reveal">
+            <div class="rbac-pills" role="tablist" aria-label="Rol Seviyeleri">
+              <button type="button" class="rbac-pill is-active" data-role="boss" role="tab" aria-selected="true">
+                <span class="pill-level">L4</span>
+                <span>Ana Yönetici</span>
+              </button>
+              <button type="button" class="rbac-pill" data-role="vice" role="tab" aria-selected="false">
+                <span class="pill-level">L3</span>
+                <span>Yönetici Yardımcısı</span>
+              </button>
+              <button type="button" class="rbac-pill" data-role="lead" role="tab" aria-selected="false">
+                <span class="pill-level">L2</span>
+                <span>Departman Yöneticisi</span>
+              </button>
+              <button type="button" class="rbac-pill" data-role="member" role="tab" aria-selected="false">
+                <span class="pill-level">L1</span>
+                <span>Departman Elemanı</span>
+              </button>
+            </div>
+
+            <div class="rbac-detail-card" id="rbacDetailCard">
+              <div class="rbac-detail-head">
+                <div>
+                  <span class="rbac-badge" id="rbacBadge">SEVİYE 4 · TAM YETKİ</span>
+                  <h3 id="rbacTitle">Ana Yönetici (Kurucu / Başkan)</h3>
+                </div>
+                <p id="rbacDesc">
+                  Tüm departmanlar, üyeler, özel sesli odalar, yardımcı yetkileri ve denetim
+                  kayıtları üzerinde sınırsız tam kontrol.
+                </p>
+              </div>
+              <ul class="rbac-perms-list" id="rbacPermsList"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           KURUMSAL GÜVENLİK KALKANI
+           ================================================================ -->
+      <section class="section" id="guvenlik">
+        <div class="container">
+          <div class="security-banner reveal">
+            <div class="security-copy">
+              <span class="section-kicker">DENETLENMİŞ GÜVENLİK MİMARİSİ</span>
+              <h2>Kurum Verileriniz Çok Katmanlı Koruma Altında</h2>
+              <p>
+                Ekip Yönetim, yayın öncesi kapsamlı beyaz kutu güvenlik denetiminden geçirilerek
+                istemci, Electron, WebRTC ve veritabanı katmanlarında sertleştirilmiştir.
+              </p>
+
+              <div class="security-grid">
+                <div class="sec-item">
+                  <strong>PostgreSQL RLS &amp; Tetikleyiciler</strong>
+                  <span>Yetki sınırları, görev tarihleri ve sohbet yazar kimliği doğrudan veritabanında korunur.</span>
+                </div>
+                <div class="sec-item">
+                  <strong>Özel Şifreli WebRTC Odaları</strong>
+                  <span>Private Realtime kanalları ve çift katmanlı eş doğrulaması ile yetkisiz giriş engellenir.</span>
+                </div>
+                <div class="sec-item">
+                  <strong>Keychain &amp; DPAPI Şifreleme</strong>
+                  <span>Oturum anahtarları Electron safeStorage ile işletim sistemi kasasında şifreli saklanır.</span>
+                </div>
+                <div class="sec-item">
+                  <strong>Magic-Byte &amp; Zip Bombası Kalkanı</strong>
+                  <span>Yüklenen her dosya gerçek imza baytlarıyla doğrulanır; sahte uzantılı dosyalar reddedilir.</span>
+                </div>
+                <div class="sec-item">
+                  <strong>Değiştirilemez Denetim Kaydı</strong>
+                  <span>Kritik rol, görev ve davet işlemleri silinemeyen sunucu taraflı Audit Log'a yazılır.</span>
+                </div>
+                <div class="sec-item">
+                  <strong>Katı CSP &amp; OAuth CSRF Koruması</strong>
+                  <span>İzole sandbox pencere, tek kullanımlık OAuth CSRF jetonu ve çıkışta tam önbellek temizliği.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           3 ADIMDA HIZLI BAŞLANGIÇ
+           ================================================================ -->
+      <section class="section section-alt" id="kurulum">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">3 ADIMDA EKİBE KATILIM</span>
+            <h2>Dakikalar İçinde Çalışmaya Başlayın</h2>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card reveal">
+              <span class="step-num">01</span>
+              <h3>Uygulamayı İndirin</h3>
+              <p>
+                Bilgisayarınıza uygun <strong>macOS (.dmg)</strong> veya
+                <strong>Windows (.exe)</strong> sürümünü tek tıkla indirip kurun.
+              </p>
+            </div>
+            <div class="step-card reveal">
+              <span class="step-num">02</span>
+              <h3>Davet Koduyla Katılın</h3>
+              <p>
+                Yöneticinizden aldığınız <code>EKIP-XXXX-XXXX-XXXX</code> davet kodunu girerek
+                doğrudan doğru departman ve rol ile hesabınızı açın.
+              </p>
+            </div>
+            <div class="step-card reveal">
+              <span class="step-num">03</span>
+              <h3>Anında Senkron Çalışın</h3>
+              <p>
+                Görevleri takip edin, belgeleri sıkıştırıp paylaşın, canlı 720p60 odalara bağlanın
+                ve <code>⌘K / Ctrl+K</code> ile asistanınızı kullanın.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ALT BİLGİ -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <strong>Ekip Yönetim</strong>
+          <span>macOS &amp; Windows · Kurumsal Ekip &amp; Topluluk Platformu</span>
+        </div>
+        <div class="footer-links">
+          <a href="#indir">macOS İndir</a>
+          <a href="#indir">Windows İndir</a>
+          <a href="#ozellikler">Özellikler</a>
+          <a href="#guvenlik">Güvenlik</a>
+        </div>
+        <div class="footer-copy">© 2026 Ekip Yönetim · v1.0.0</div>
+      </div>
+    </footer>
+
+    <!-- İNDİRME & KURULUM REHBERİ MODALI -->
+    <div class="modal-backdrop" id="downloadModal" hidden aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button type="button" class="modal-close" id="modalClose" aria-label="Kapat">✕</button>
+        <div class="modal-kicker" id="modalKicker">İNDİRME HAZIRLANIYOR</div>
+        <h3 id="modalTitle">Ekip Yönetim İndiriliyor</h3>
+        <p id="modalBody" class="modal-body"></p>
+
+        <div class="modal-file-box">
+          <div>
+            <small>Paket Dosyası</small>
+            <strong id="modalFileName">—</strong>
+          </div>
+          <div>
+            <small>Sürüm</small>
+            <strong id="modalVersion">v1.0.0</strong>
+          </div>
+        </div>
+
+        <div class="modal-checksum-box" id="modalChecksumBox" hidden>
+          <div class="modal-checksum-head">
+            <span>SHA-256 Dosya Doğrulama Özeti</span>
+            <div class="modal-checksum-actions">
+              <a
+                href="#"
+                id="modalChecksumsLink"
+                class="modal-checksum-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                SHA256SUMS.txt ↗
+              </a>
+              <button type="button" class="modal-copy-btn" id="modalCopyShaBtn">
+                Kopyala
+              </button>
+            </div>
+          </div>
+          <code class="modal-sha-code" id="modalSha256">—</code>
+          <code class="modal-cmd-code" id="modalVerifyCmd">—</code>
+        </div>
+
+        <div class="modal-steps-box">
+          <strong id="modalGuideTitle">Kurulum Adımları</strong>
+          <ol id="modalGuideSteps"></ol>
+        </div>
+
+        <div class="modal-footer">
+          <a href="#" id="modalDirectLink" class="btn btn-primary" hidden>İndirmeyi Başlat</a>
+          <button type="button" class="btn btn-outline" id="modalOkBtn">Kapat</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
