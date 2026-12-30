@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Ekip Yönetim — macOS ve Windows için hiyerarşik görev yönetimi, canlı 720p60 görüntülü toplantı, departman sohbeti, 49 MB akıllı dosya sıkıştırıcı ve ücretsiz yerel takım asistanı."
+      content="Strata — macOS ve Windows için katmanlı görev yönetimi, canlı 720p60 görüntülü toplantı, departman sohbeti, 49 MB akıllı dosya sıkıştırıcı ve ücretsiz yerel takım asistanı."
     />
     <meta name="theme-color" content="#0c1020" />
     <meta name="referrer" content="no-referrer" />
@@ -13,7 +13,7 @@
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none';"
     />
-    <title>Ekip Yönetim — Kurumsal Masaüstü Ekip Platformu</title>
+    <title>Strata — Kurumsal Masaüstü Ekip Platformu</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -21,19 +21,41 @@
     <!-- Sabit Cam Efektli Üst Gezinme Çubuğu -->
     <header class="site-nav" id="top">
       <div class="nav-inner container">
-        <a href="#top" class="brand-link" aria-label="Ekip Yönetim Ana Sayfa">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
-              <path
-                d="M9 8.5h14v3.4H12.9v2.8h8.6v3.2h-8.6v3h10.1v3.4H9V8.5z"
-                fill="currentColor"
-              />
-              <circle cx="23.5" cy="9" r="2.2" fill="#6ee7b7" />
+        <a href="#top" class="brand-link" aria-label="Strata Ana Sayfa">
+          <span class="brand-mark is-strata" aria-hidden="true">
+            <svg viewBox="0 0 120 120" width="36" height="36" fill="none">
+              <defs>
+                <linearGradient id="navBg" x1="10" y1="8" x2="110" y2="112" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#1B2347" />
+                  <stop offset="55%" stop-color="#0F152D" />
+                  <stop offset="100%" stop-color="#080B19" />
+                </linearGradient>
+                <linearGradient id="navTop" x1="34" y1="22" x2="96" y2="46" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#0EA5E9" />
+                  <stop offset="55%" stop-color="#22D3EE" />
+                  <stop offset="100%" stop-color="#A5F3FC" />
+                </linearGradient>
+                <linearGradient id="navMid" x1="24" y1="50" x2="96" y2="70" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#6366F1" />
+                  <stop offset="55%" stop-color="#818CF8" />
+                  <stop offset="100%" stop-color="#38BDF8" />
+                </linearGradient>
+                <linearGradient id="navBot" x1="24" y1="76" x2="86" y2="98" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#3730A3" />
+                  <stop offset="55%" stop-color="#4F46E5" />
+                  <stop offset="100%" stop-color="#818CF8" />
+                </linearGradient>
+              </defs>
+              <rect x="4" y="4" width="112" height="112" rx="28" fill="url(#navBg)" />
+              <rect x="4.75" y="4.75" width="110.5" height="110.5" rx="27.25" stroke="rgba(165,180,252,0.32)" stroke-width="1.5" />
+              <path d="M26.5 85.2L36.8 75.5C38.4 74 40.5 73.2 42.7 73.2H82.2C86.6 73.2 88.8 78.5 85.6 81.6L75.4 91.3C73.8 92.8 71.7 93.6 69.5 93.6H29.8C25.4 93.6 23.2 88.3 26.5 85.2Z" fill="url(#navBot)" />
+              <path d="M23.5 61.5L34.4 51.2C36 49.7 38.1 48.9 40.3 48.9H90.2C94.6 48.9 96.8 54.2 93.5 57.3L82.6 67.6C81 69.1 78.9 69.9 76.7 69.9H26.8C22.4 69.9 20.2 64.6 23.5 61.5Z" fill="url(#navMid)" />
+              <path d="M34.5 38.1L44.8 28.4C46.4 26.9 48.5 26.1 50.7 26.1H90.2C94.6 26.1 96.8 31.4 93.6 34.5L83.3 44.2C81.7 45.7 79.6 46.5 77.4 46.5H37.8C33.4 46.5 31.2 41.2 34.5 38.1Z" fill="url(#navTop)" />
             </svg>
           </span>
           <span class="brand-text">
-            <strong>Ekip Yönetim</strong>
-            <span class="brand-ver">v1.0</span>
+            <strong>Strata</strong>
+            <span class="brand-ver">v1.1</span>
           </span>
         </a>
 
@@ -197,7 +219,7 @@
         <div class="container hero-content">
           <div class="hero-pill">
             <span class="live-dot" aria-hidden="true"></span>
-            <span>v1.0 Yayında · macOS &amp; Windows · %100 Ücretsiz Topluluk Sürümü</span>
+            <span>v1.1.0 Yayında · macOS &amp; Windows · %100 Ücretsiz Topluluk Sürümü</span>
           </div>
 
           <h1 class="hero-title">
@@ -284,7 +306,7 @@
                   <span class="tl tl-amber"></span>
                   <span class="tl tl-green"></span>
                 </div>
-                <div class="win-title">Ekip Yönetim — Masaüstü İstemcisi</div>
+                <div class="win-title">Strata — Masaüstü İstemcisi</div>
                 <div class="win-status">
                   <span class="win-dot"></span>
                   <span>Canlı Senkron · 4ms</span>
@@ -559,9 +581,9 @@
               </div>
 
               <div class="dl-specs">
-                <span>Sürüm <strong>1.0.1</strong></span>
+                <span>Sürüm <strong>1.1.0</strong></span>
                 <span>Biçim <strong>.dmg</strong></span>
-                <span>Boyut <strong>~115 MB</strong></span>
+                <span>Mimari <strong>ARM64 &amp; x64</strong></span>
                 <span>Lisans <strong>Ücretsiz</strong></span>
               </div>
 
@@ -585,10 +607,11 @@
               </div>
 
               <details class="dl-guide">
-                <summary>İlk açılışta "Tanınmayan Geliştirici" uyarısı çıkarsa?</summary>
+                <summary>İlk açılışta "Tanınmayan Geliştirici / Hasarlı" uyarısı çıkarsa?</summary>
                 <ol>
-                  <li>İndirilen <code>.dmg</code> dosyasını açıp <strong>Ekip Yönetim</strong> uygulamasını <strong>Applications</strong> klasörüne sürükleyin.</li>
-                  <li>İlk açılışta uyarı çıkarsa <strong>Sistem Ayarları → Gizlilik ve Güvenlik</strong> bölümünden <strong>"Yine de Aç"</strong> butonuna tıklayın (yalnızca ilk kez sorulur).</li>
+                  <li>İndirilen <code>.dmg</code> dosyasını açıp <strong>Strata</strong> uygulamasını <strong>Applications (Uygulamalar)</strong> klasörüne sürükleyin.</li>
+                  <li>İmzasız topluluk sürümünde macOS uyarı verirse <strong>Sistem Ayarları → Gizlilik ve Güvenlik</strong> ekranından <strong>"Yine de Aç"</strong> butonuna tıklayın (yalnızca ilk açılışta sorulur).</li>
+                  <li>macOS Sequoia veya yeni sürümlerde "hasarlı" uyarısı çıkarsa Terminal'de şu tek komutu çalıştırın: <code>xattr -cr /Applications/Strata.app</code></li>
                 </ol>
               </details>
             </article>
@@ -611,9 +634,9 @@
               </div>
 
               <div class="dl-specs">
-                <span>Sürüm <strong>1.0.1</strong></span>
-                <span>Biçim <strong>.zip</strong></span>
-                <span>Boyut <strong>147 MB</strong></span>
+                <span>Sürüm <strong>1.1.0</strong></span>
+                <span>Biçim <strong>.exe</strong></span>
+                <span>Mimari <strong>64-bit (x64)</strong></span>
                 <span>Lisans <strong>Ücretsiz</strong></span>
               </div>
 
@@ -623,8 +646,8 @@
                   class="btn btn-primary btn-full download-trigger"
                   data-platform="win-x64"
                 >
-                  <span>Windows 10 / 11 Paketi İndir</span>
-                  <small>64-bit .zip</small>
+                  <span>Windows 10 / 11 Kurulum (.exe)</span>
+                  <small>Setup .exe</small>
                 </button>
                 <button
                   type="button"
@@ -632,15 +655,15 @@
                   data-platform="win-portable"
                 >
                   <span>Taşınabilir (Kurulumsuz) Sürüm</span>
-                  <small>Portable .zip</small>
+                  <small>Portable .exe</small>
                 </button>
               </div>
 
               <details class="dl-guide">
                 <summary>Windows SmartScreen mavi ekran uyarısı çıkarsa?</summary>
                 <ol>
-                  <li>Mavi Windows Defender SmartScreen penceresinde <strong>"Ek bilgi" (More info)</strong> bağlantısına tıklayın.</li>
-                  <li>Açılan <strong>"Yine de çalıştır" (Run anyway)</strong> butonuyla kurulum sihirbazını başlatın.</li>
+                  <li>İmzasız topluluk sürümünde mavi Windows Defender SmartScreen penceresi açılırsa <strong>"Ek bilgi" (More info)</strong> bağlantısına tıklayın.</li>
+                  <li>Altta açılan <strong>"Yine de çalıştır" (Run anyway)</strong> butonuyla <strong>Strata</strong> kurulumunu başlatın (yalnızca ilk açılışta sorulur).</li>
                 </ol>
               </details>
             </article>
@@ -819,7 +842,7 @@
               <span class="section-kicker">DENETLENMİŞ GÜVENLİK MİMARİSİ</span>
               <h2>Kurum Verileriniz Çok Katmanlı Koruma Altında</h2>
               <p>
-                Ekip Yönetim, yayın öncesi kapsamlı beyaz kutu güvenlik denetiminden geçirilerek
+                Strata, yayın öncesi kapsamlı beyaz kutu güvenlik denetiminden geçirilerek
                 istemci, Electron, WebRTC ve veritabanı katmanlarında sertleştirilmiştir.
               </p>
 
@@ -898,7 +921,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-brand">
-          <strong>Ekip Yönetim</strong>
+          <strong>Strata</strong>
           <span>macOS &amp; Windows · Kurumsal Ekip &amp; Topluluk Platformu</span>
         </div>
         <div class="footer-links">
@@ -907,7 +930,7 @@
           <a href="#ozellikler">Özellikler</a>
           <a href="#guvenlik">Güvenlik</a>
         </div>
-        <div class="footer-copy">© 2026 Ekip Yönetim · v1.0.1</div>
+        <div class="footer-copy">© 2026 Strata · v1.1.0</div>
       </div>
     </footer>
 
@@ -916,7 +939,7 @@
       <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <button type="button" class="modal-close" id="modalClose" aria-label="Kapat">✕</button>
         <div class="modal-kicker" id="modalKicker">İNDİRME HAZIRLANIYOR</div>
-        <h3 id="modalTitle">Ekip Yönetim İndiriliyor</h3>
+        <h3 id="modalTitle">Strata İndiriliyor</h3>
         <p id="modalBody" class="modal-body"></p>
 
         <div class="modal-file-box">
@@ -926,7 +949,7 @@
           </div>
           <div>
             <small>Sürüm</small>
-            <strong id="modalVersion">v1.0.1</strong>
+            <strong id="modalVersion">v1.1.0</strong>
           </div>
         </div>
 

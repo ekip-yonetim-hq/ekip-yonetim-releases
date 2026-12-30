@@ -12,66 +12,62 @@
    * =========================================================================
    */
   const RELEASE_BASE =
-    'https://github.com/ekip-yonetim-hq/ekip-yonetim-releases/releases/download/v1.0.1';
+    'https://github.com/ekip-yonetim-hq/ekip-yonetim-releases/releases/download/v1.1.0';
 
   const DOWNLOAD_CONFIG = {
-    version: 'v1.0.1',
+    version: 'v1.1.0',
     checksumsUrl: `${RELEASE_BASE}/SHA256SUMS.txt`,
     platforms: {
       'mac-arm64': {
         title: 'macOS (Apple Silicon · M1/M2/M3/M4)',
-        fileName: 'Ekip-Yonetim-1.0.1-arm64.dmg',
-        url: `${RELEASE_BASE}/Ekip-Yonetim-1.0.1-arm64.dmg`,
-        sha256:
-          '414ed42f4412bb501b57e1eaa4ba727bb371b8246f0529a8f28388c90e0aa1da',
-        verifyCmd: 'shasum -a 256 ~/Downloads/Ekip-Yonetim-1.0.1-arm64.dmg',
+        fileName: 'Strata-1.1.0-arm64.dmg',
+        url: `${RELEASE_BASE}/Strata-1.1.0-arm64.dmg`,
+        sha256: '2713a0189ad0ce4bbfc7004bcc86233a11bbc5fc208c8c0e4a7ff86ddebb222e',
+        verifyCmd: 'shasum -a 256 ~/Downloads/Strata-1.1.0-arm64.dmg',
         guideTitle: 'macOS Kurulum Adımları',
         steps: [
-          'İndirme tamamlandıktan sonra aşağıdaki SHA-256 özetini terminalde doğrulayabilirsiniz.',
-          'İndirilen .dmg dosyasını çift tıklayıp Ekip Yönetim simgesini Applications (Uygulamalar) klasörüne sürükleyin.',
-          'İlk açılışta macOS geliştirici onayı isterse Sistem Ayarları → Gizlilik ve Güvenlik bölümünden yalnızca SHA-256 doğrulaması eşleşen paketi onaylayın.',
+          'İndirilen .dmg dosyasını çift tıklayıp Strata simgesini Applications (Uygulamalar) klasörüne sürükleyin.',
+          'İlk açılışta macOS geliştirici onayı isterse Sistem Ayarları → Gizlilik ve Güvenlik bölümünden "Yine de Aç" butonuna tıklayın.',
+          'macOS Sequoia veya yeni sürümlerde "hasarlı" uyarısı görünürse Terminalde şu komutu çalıştırın: xattr -cr /Applications/Strata.app',
           'Yöneticinizden aldığınız davet koduyla veya mevcut hesabınızla giriş yapın.',
         ],
       },
       'mac-x64': {
         title: 'macOS (Intel İşlemci · x64)',
-        fileName: 'Ekip-Yonetim-1.0.1-x64.dmg',
-        url: '',
-        sha256: '',
-        verifyCmd: 'shasum -a 256 ~/Downloads/Ekip-Yonetim-1.0.1-x64.dmg',
+        fileName: 'Strata-1.1.0-x64.dmg',
+        url: `${RELEASE_BASE}/Strata-1.1.0-x64.dmg`,
+        sha256: '72ad4c049ecbcf423b6b7ed33ef8625e497a82437b840375df5d86f63b105875',
+        verifyCmd: 'shasum -a 256 ~/Downloads/Strata-1.1.0-x64.dmg',
         guideTitle: 'macOS (Intel) Kurulum Adımları',
         steps: [
-          'Intel (x64) paketi GitHub Actions üzerinden yayınlandığında bu alandan doğrudan indirilebilecektir.',
-          'SHA-256 özetini doğruladıktan sonra .dmg içindeki Ekip Yönetim uygulamasını Applications klasörüne bırakın.',
+          'İndirilen .dmg dosyasını çift tıklayıp Strata simgesini Applications (Uygulamalar) klasörüne bırakın.',
+          'İlk açılışta uyarı çıkarsa Sistem Ayarları → Gizlilik ve Güvenlik bölümünden "Yine de Aç" deyin (gerekirse Terminalde: xattr -cr /Applications/Strata.app).',
           'Hesabınızla veya davet koduyla ekibinize katılın.',
         ],
       },
       'win-x64': {
-        title: 'Windows 10 / 11 (64-bit Paket)',
-        fileName: 'Ekip-Yonetim-1.0.1-x64.zip',
-        url: `${RELEASE_BASE}/Ekip-Yonetim-1.0.1-x64.zip`,
-        sha256:
-          '030ccab3f061d404f210fdc7f07aed432cc13ba66a56c2b8d53400281cbcfa52',
-        verifyCmd: 'certutil -hashfile Ekip-Yonetim-1.0.1-x64.zip SHA256',
+        title: 'Windows 10 / 11 (64-bit Kurulum)',
+        fileName: 'Strata-Setup-1.1.0-x64.exe',
+        url: `${RELEASE_BASE}/Strata-Setup-1.1.0-x64.exe`,
+        sha256: '86dd09b05ed9adf19db13b152b9036e109035616faff600b43dac0743f38d605',
+        verifyCmd: 'certutil -hashfile Strata-Setup-1.1.0-x64.exe SHA256',
         guideTitle: 'Windows Kurulum Adımları',
         steps: [
-          'İndirme tamamlandıktan sonra PowerShell/CMD üzerinden aşağıdaki SHA-256 özetini doğrulayabilirsiniz.',
-          'İndirilen .zip dosyasına sağ tıklayıp "Tümünü Ayıkla" (Extract All) diyerek bir klasöre çıkarın.',
-          'Çıkan klasördeki "Ekip Yönetim.exe" dosyasını çift tıklayıp çalıştırın.',
-          'Yalnızca SHA-256 özeti birebir eşleşiyorsa Windows SmartScreen uyarısında "Ek bilgi" → "Yine de çalıştır" adımıyla açın.',
+          'İndirilen "Strata-Setup-1.1.0-x64.exe" kurulum dosyasını çift tıklayıp çalıştırın.',
+          'Mavi Windows SmartScreen penceresi açılırsa "Ek bilgi" (More info) → "Yine de çalıştır" (Run anyway) adımıyla devam edin.',
+          'Kurulum tamamlandığında masaüstündeki Strata kısayolundan giriş yapın.',
         ],
       },
       'win-portable': {
         title: 'Windows Taşınabilir (Kurulumsuz)',
-        fileName: 'Ekip-Yonetim-1.0.1-x64.zip',
-        url: `${RELEASE_BASE}/Ekip-Yonetim-1.0.1-x64.zip`,
-        sha256:
-          '030ccab3f061d404f210fdc7f07aed432cc13ba66a56c2b8d53400281cbcfa52',
-        verifyCmd: 'certutil -hashfile Ekip-Yonetim-1.0.1-x64.zip SHA256',
+        fileName: 'Strata-Portable-1.1.0-x64.exe',
+        url: `${RELEASE_BASE}/Strata-Portable-1.1.0-x64.exe`,
+        sha256: '115c0b1f02bc123f9e396f188d9b53ef6128e4339c7cf4819df17f388bfd72e5',
+        verifyCmd: 'certutil -hashfile Strata-Portable-1.1.0-x64.exe SHA256',
         guideTitle: 'Windows Taşınabilir Sürüm Adımları',
         steps: [
-          'SHA-256 özetini doğruladıktan sonra .zip arşivini bir klasöre çıkarıp kurulumsuz olarak "Ekip Yönetim.exe" dosyasını açın.',
-          'Oturum anahtarlarınız Windows DPAPI ile yerel olarak şifrelenir.',
+          'İndirilen "Strata-Portable-1.1.0-x64.exe" dosyasını kurulum gerektirmeden doğrudan çift tıklayıp çalıştırın.',
+          'Windows SmartScreen uyarısında "Ek bilgi" → "Yine de çalıştır" ile açabilirsiniz; oturum anahtarlarınız Windows DPAPI ile şifrelenir.',
         ],
       },
     },
@@ -331,6 +327,18 @@
         }
         if (modalCopyShaBtn) {
           modalCopyShaBtn.textContent = 'Kopyala';
+          modalCopyShaBtn.hidden = false;
+        }
+        modalChecksumBox.hidden = false;
+      } else if (hasLiveUrl) {
+        activeSha256 = '';
+        modalSha256.textContent = 'Resmi özet dosyası: SHA256SUMS.txt';
+        modalVerifyCmd.textContent = cfg.verifyCmd || '';
+        if (modalChecksumsLink) {
+          modalChecksumsLink.href = DOWNLOAD_CONFIG.checksumsUrl;
+        }
+        if (modalCopyShaBtn) {
+          modalCopyShaBtn.hidden = true;
         }
         modalChecksumBox.hidden = false;
       } else {

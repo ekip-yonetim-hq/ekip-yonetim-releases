@@ -171,6 +171,15 @@ code {
   box-shadow: 0 6px 18px rgba(99, 102, 241, 0.36);
 }
 
+.brand-mark.is-strata {
+  background: transparent;
+  box-shadow: 0 4px 16px rgba(34, 211, 238, 0.28);
+}
+
+.brand-mark.is-strata svg {
+  display: block;
+}
+
 .brand-text {
   display: inline-flex;
   align-items: center;
