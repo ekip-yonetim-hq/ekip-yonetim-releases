@@ -765,6 +765,10 @@ html[data-theme='light'] .text-gradient {
   padding: 4px 8px;
 }
 
+.win-sidebar-label-spaced {
+  margin-top: 14px;
+}
+
 .win-dept {
   font-size: 12.5px;
   font-weight: 500;
@@ -949,6 +953,18 @@ html[data-theme='light'] .text-gradient {
   height: 8px;
   border-radius: 50%;
   margin-right: 5px;
+}
+
+.mock-donut-legend i.dot-ok {
+  background: #10b981;
+}
+
+.mock-donut-legend i.dot-accent {
+  background: #6366f1;
+}
+
+.mock-donut-legend i.dot-warn {
+  background: #f59e0b;
 }
 
 .mock-feed-title {
