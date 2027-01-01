@@ -12,61 +12,61 @@
    * =========================================================================
    */
   const RELEASE_BASE =
-    'https://github.com/ekip-yonetim-hq/ekip-yonetim-releases/releases/download/v1.1.0';
+    'https://github.com/ekip-yonetim-hq/ekip-yonetim-releases/releases/download/v1.2.0';
 
   const DOWNLOAD_CONFIG = {
-    version: 'v1.1.0',
+    version: 'v1.2.0',
     checksumsUrl: `${RELEASE_BASE}/SHA256SUMS.txt`,
     platforms: {
       'mac-arm64': {
         title: 'macOS (Apple Silicon · M1/M2/M3/M4)',
-        fileName: 'Strata-1.1.0-arm64.dmg',
-        url: `${RELEASE_BASE}/Strata-1.1.0-arm64.dmg`,
-        sha256: '2713a0189ad0ce4bbfc7004bcc86233a11bbc5fc208c8c0e4a7ff86ddebb222e',
-        verifyCmd: 'shasum -a 256 ~/Downloads/Strata-1.1.0-arm64.dmg',
+        fileName: 'Strata-1.2.0-arm64.dmg',
+        url: `${RELEASE_BASE}/Strata-1.2.0-arm64.dmg`,
+        sha256: '50e24e6c7ecf15ed22b6a801daac270384182bb27a2dce283b066a9c9bc0e9e8',
+        verifyCmd: 'shasum -a 256 ~/Downloads/Strata-1.2.0-arm64.dmg',
         guideTitle: 'macOS Kurulum Adımları',
         steps: [
           'İndirilen .dmg dosyasını çift tıklayıp Strata simgesini Applications (Uygulamalar) klasörüne sürükleyin.',
           'İlk açılışta macOS geliştirici onayı isterse Sistem Ayarları → Gizlilik ve Güvenlik bölümünden "Yine de Aç" butonuna tıklayın.',
           'macOS Sequoia veya yeni sürümlerde "hasarlı" uyarısı görünürse Terminalde şu komutu çalıştırın: xattr -cr /Applications/Strata.app',
-          'Yöneticinizden aldığınız davet koduyla veya mevcut hesabınızla giriş yapın.',
+          'Yöneticinizden aldığınız davet koduyla katılın veya "Yeni Şirket / Ekip Kur" ile kendi organizasyonunuzu oluşturun.',
         ],
       },
       'mac-x64': {
         title: 'macOS (Intel İşlemci · x64)',
-        fileName: 'Strata-1.1.0-x64.dmg',
-        url: `${RELEASE_BASE}/Strata-1.1.0-x64.dmg`,
-        sha256: '72ad4c049ecbcf423b6b7ed33ef8625e497a82437b840375df5d86f63b105875',
-        verifyCmd: 'shasum -a 256 ~/Downloads/Strata-1.1.0-x64.dmg',
+        fileName: 'Strata-1.2.0-x64.dmg',
+        url: `${RELEASE_BASE}/Strata-1.2.0-x64.dmg`,
+        sha256: '4f3fa3386a038c1732562b0d9a2f749a0908ab8ef70fce8f12a89fb81be134ca',
+        verifyCmd: 'shasum -a 256 ~/Downloads/Strata-1.2.0-x64.dmg',
         guideTitle: 'macOS (Intel) Kurulum Adımları',
         steps: [
           'İndirilen .dmg dosyasını çift tıklayıp Strata simgesini Applications (Uygulamalar) klasörüne bırakın.',
           'İlk açılışta uyarı çıkarsa Sistem Ayarları → Gizlilik ve Güvenlik bölümünden "Yine de Aç" deyin (gerekirse Terminalde: xattr -cr /Applications/Strata.app).',
-          'Hesabınızla veya davet koduyla ekibinize katılın.',
+          'Hesabınızla giriş yapın, davet koduyla katılın veya yeni bir şirket/ekip kurun.',
         ],
       },
       'win-x64': {
         title: 'Windows 10 / 11 (64-bit Kurulum)',
-        fileName: 'Strata-Setup-1.1.0-x64.exe',
-        url: `${RELEASE_BASE}/Strata-Setup-1.1.0-x64.exe`,
-        sha256: '86dd09b05ed9adf19db13b152b9036e109035616faff600b43dac0743f38d605',
-        verifyCmd: 'certutil -hashfile Strata-Setup-1.1.0-x64.exe SHA256',
+        fileName: 'Strata-Setup-1.2.0-x64.exe',
+        url: `${RELEASE_BASE}/Strata-Setup-1.2.0-x64.exe`,
+        sha256: '8647dca1f86757d7a59fd213954139b6d110c8658d986623abbeb6b8eed7269b',
+        verifyCmd: 'certutil -hashfile Strata-Setup-1.2.0-x64.exe SHA256',
         guideTitle: 'Windows Kurulum Adımları',
         steps: [
-          'İndirilen "Strata-Setup-1.1.0-x64.exe" kurulum dosyasını çift tıklayıp çalıştırın.',
+          'İndirilen "Strata-Setup-1.2.0-x64.exe" kurulum dosyasını çift tıklayıp çalıştırın.',
           'Mavi Windows SmartScreen penceresi açılırsa "Ek bilgi" (More info) → "Yine de çalıştır" (Run anyway) adımıyla devam edin.',
           'Kurulum tamamlandığında masaüstündeki Strata kısayolundan giriş yapın.',
         ],
       },
       'win-portable': {
         title: 'Windows Taşınabilir (Kurulumsuz)',
-        fileName: 'Strata-Portable-1.1.0-x64.exe',
-        url: `${RELEASE_BASE}/Strata-Portable-1.1.0-x64.exe`,
-        sha256: '115c0b1f02bc123f9e396f188d9b53ef6128e4339c7cf4819df17f388bfd72e5',
-        verifyCmd: 'certutil -hashfile Strata-Portable-1.1.0-x64.exe SHA256',
+        fileName: 'Strata-Portable-1.2.0-x64.exe',
+        url: `${RELEASE_BASE}/Strata-Portable-1.2.0-x64.exe`,
+        sha256: 'f4e78a93eb76a4732f78c1f52ed2e8ce37f4d9c3dda56bdd6954fbd528e23212',
+        verifyCmd: 'certutil -hashfile Strata-Portable-1.2.0-x64.exe SHA256',
         guideTitle: 'Windows Taşınabilir Sürüm Adımları',
         steps: [
-          'İndirilen "Strata-Portable-1.1.0-x64.exe" dosyasını kurulum gerektirmeden doğrudan çift tıklayıp çalıştırın.',
+          'İndirilen "Strata-Portable-1.2.0-x64.exe" dosyasını kurulum gerektirmeden doğrudan çift tıklayıp çalıştırın.',
           'Windows SmartScreen uyarısında "Ek bilgi" → "Yine de çalıştır" ile açabilirsiniz; oturum anahtarlarınız Windows DPAPI ile şifrelenir.',
         ],
       },
